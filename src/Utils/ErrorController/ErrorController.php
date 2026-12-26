@@ -22,9 +22,7 @@ final readonly class ErrorController
         return new JsonResponse(
             $this->getBody($exception),
             $this->getHttpCode($exception),
-            [
-                'Content-Type' => 'application/json',
-            ],
+            ['Content-Type' => 'application/json'],
         );
     }
 

@@ -23,8 +23,5 @@ parameters:
     - test/bootstrap.php
   ignoreErrors:
     -
-        message: '#Method Utils\\ErrorController\\ErrorController::getHttpCode\(\) should return int but returns int<100, 500>\|string.#'
-        path: src/Utils/ErrorController
-    -
         message: '#\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given#'
         path: src/Shared/Domain/ValueObject/Decimal/InvalidDecimalException.php
